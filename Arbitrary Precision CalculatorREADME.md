@@ -1,7 +1,1 @@
-Arbitrary Precision Calculator
-A command-line Arbitrary Precision Calculator (APC) written in C that performs arithmetic on large integers beyond standard primitive data type limits using doubly linked lists to store numbers digit by digit.
-key features
-Performs addition (+), subtraction (-), multiplication (x), and integer division (/) on large numbers via CLI
-Stores digits in doubly linked lists to handle numbers beyond standard data type limits
-Supports positive and negative operands with sign handling and magnitude comparison
-Validates command-line arguments and cleans up leading zeros and list memory
+Arbitrary Precision CalculatorProject Overview: Arbitrary Precision Calculator project is designed to perform arithmetic on very large numbers beyond standard primitive data type limits by storing digits in doubly linked lists and processing operations digit by digit.   Key Features: Supports addition (+), subtraction (-), multiplication (x), and integer division (/) via command-line arguments, handles positive and negative signs with magnitude comparison, validates inputs, and cleans up leading zeros and list memory.
