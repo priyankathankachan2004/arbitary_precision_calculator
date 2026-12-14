@@ -1,4 +1,4 @@
- # Arbitrary Precision CalculatorProject 
+ # Arbitrary Precision Calculator
 
 Description:
 The project is designed to perform arithmetic on very large numbers beyond standard primitive data type limits by storing digits in doubly linked lists and processing operations digit by digit.
